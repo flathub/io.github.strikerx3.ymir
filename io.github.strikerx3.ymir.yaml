@@ -76,8 +76,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/marzer/tomlplusplus.git
-        tag: v3.4.0
-        commit: 30172438cee64926dc41fdd9c11fb3ba5b2ba9de
+        tag: v3.5.1
+        commit: efd80e03356af65c7d4e61c56ffb326b34f8d0f4
   - name: Catch2
     buildsystem: cmake
     build-options:
@@ -106,8 +106,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/curl/curl.git
-        tag: curl-8_23_0
-        commit: 3163ec065643ba20709f190111f42c3e1fe95273
+        tag: curl-8_24_0
+        commit: e84766b621302deca6061aa5687a24e73bfaabbe
   - name: semver
     buildsystem: cmake
     build-options:
@@ -237,8 +237,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/StrikerX3/Ymir.git
-        tag: v0.4.2
-        commit: aadfd12f5d89e03e663c7332c664738318180059
+        tag: v0.4.3
+        commit: e4a0e0792f9aa29f3151ea45e202cb25f71a7109
         x-checker-data:
           type: json
           url: https://api.github.com/repos/StrikerX3/ymir/releases/latest

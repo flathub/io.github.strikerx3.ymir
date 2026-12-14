@@ -1,15 +1,15 @@
 diff --git a/apps/ymir-sdl3/res/io.github.strikerx3.ymir.xml b/apps/ymir-sdl3/res/io.github.strikerx3.ymir.xml
-index a6b3a008..84ba65e2 100644
+index 56ee6640..53df3907 100644
 --- a/apps/ymir-sdl3/res/io.github.strikerx3.ymir.xml
 +++ b/apps/ymir-sdl3/res/io.github.strikerx3.ymir.xml
 @@ -61,10 +61,6 @@
      <binary>ymir-sdl3</binary>
    </provides>
    <releases>
--    <release version="0.4.3" date="202X-XX-XX">
+-    <release version="0.4.4" date="202X-XX-XX">
 -      <description/>
--      <url>https://github.com/ymir-emu/Ymir/releases/tag/v0.4.3</url>
+-      <url>https://github.com/ymir-emu/Ymir/releases/tag/v0.4.4</url>
 -    </release>
-     <release version="0.4.2" date="2026-12-13">
+     <release version="0.4.3" date="2026-12-14">
        <description/>
-       <url>https://github.com/ymir-emu/Ymir/releases/tag/v0.4.2</url>
+       <url>https://github.com/ymir-emu/Ymir/releases/tag/v0.4.3</url>
