@@ -245,8 +245,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/StrikerX3/Ymir.git
-        tag: v0.4.1
-        commit: d49c0868cf9998d279394498ad0cd0efbd102ccb
+        tag: v0.4.2
+        commit: aadfd12f5d89e03e663c7332c664738318180059
         x-checker-data:
           type: json
           url: https://api.github.com/repos/StrikerX3/ymir/releases/latest
